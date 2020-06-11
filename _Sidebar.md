@@ -1,9 +1,5 @@
-<ul>
-  <li>Home
-  <li>Data Collection, Processing and Cleaning
-    <ul>
-      <li>Connecting to Twitter</li>
-      <li>Cleaning the Data</li>
-    </ul>
-</li>
-</ul>
+* [Home](https://github.com/sarahcgall/auscampaigntweets/wiki)
+
+* Data Collection, Processing and Cleaning
+    * [Connecting to Twitter](https://github.com/sarahcgall/auscampaigntweets/wiki/Connecting-to-Twitter)
+    * [Cleaning the Data](https://github.com/sarahcgall/auscampaigntweets/wiki/Cleaning-the-Data)
