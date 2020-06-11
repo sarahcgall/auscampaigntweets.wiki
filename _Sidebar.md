@@ -1,4 +1,4 @@
-[Home](https://github.com/sarahcgall/auscampaigntweets/wiki)
+[**Home**](https://github.com/sarahcgall/auscampaigntweets/wiki)
 
 **Data Collection, Processing and Cleaning**
 - [Connecting to Twitter](https://github.com/sarahcgall/auscampaigntweets/wiki/Connecting-to-Twitter)
@@ -15,3 +15,5 @@
 **Data Analysis**
 - [Sentiment](https://github.com/sarahcgall/auscampaigntweets/wiki/Sentiment)
 - [Performance](https://github.com/sarahcgall/auscampaigntweets/wiki/Performance)
+
+[**Credit**](https://github.com/sarahcgall/auscampaigntweets/wiki/Credits)
